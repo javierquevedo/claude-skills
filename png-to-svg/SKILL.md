@@ -41,10 +41,9 @@ Converts PNG images to clean vector SVGs using `potrace` — best for silhouette
 - Skips any PNG that already has a `.svg` counterpart
 - Converts via: PNG → BMP (magick) → SVG (potrace) → cleans up BMP
 
-## User's Project
+## Notes
 
-- Silhouette folder: `/Users/senc/Documents/LuminaStories/imagenes/siluetas/`
-- SVGs are scaled to 50% width/height (viewBox stays full for crisp rendering)
+- SVGs scaled to 50%: only change `width`/`height` attributes, keep `viewBox` intact for crisp rendering
 
 ## Common Mistakes
 
